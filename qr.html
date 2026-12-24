@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery QR Codes | Music in Metal</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="assets/images/site/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="qr-page" data-page="qr">
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <main id="main-content">
+    <div class="qr-topbar">
+      <a href="index.html" class="qr-back-link">&larr; Return to Music in Metal</a>
+      <button type="button" id="qr-print-btn" class="qr-print-btn">Print QR Sheets</button>
+    </div>
+
+    <h1>Gallery Placard QR Codes</h1>
+    <p class="qr-meta">Generated locally for all <strong>Available</strong> and <strong>On Display</strong> works using <code>SITE_BASE_URL</code>: <code id="qr-base-url"></code></p>
+
+    <div id="qr-warning" class="qr-warning" role="alert">
+      <strong>Do Not Print These QR Codes Yet</strong>
+      <p>The configured <code>SITE_BASE_URL</code> in <code>js/main.js</code> is still a placeholder or points to a <code>github.io</code> address. Printed placards cannot be changed after printing. Wait until the custom domain (such as <code>https://musicinmetal.com</code>) is registered and live, update <code>SITE_BASE_URL</code> in <code>js/main.js</code>, and reload this page before printing.</p>
+    </div>
+
+    <div id="qr-grid" class="qr-grid">
+      <p>Generating QR codes…</p>
+    </div>
+  </main>
+
+  <script src="js/qrcode.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

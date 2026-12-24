@@ -1,0 +1,28 @@
+# Copy this file into a new sculpture folder and rename it to: info.txt
+# Then drop your photos into a "photos" subfolder (and optional .m4a excerpt)
+# and run:  .\tools\add-from-folder.ps1 -Folder "C:\path\to\YourNewPieceFolder"
+
+Title: Prelude in C
+Composer: Johann Sebastian Bach
+CatalogueNumber: 15.00
+Subtitle: From The Well-Tempered Clavier, Book I, BWV 846, Johann Sebastian Bach
+Status: available
+Aspect: standard
+ValuedAt: $1,500
+Dimensions: 30 × 10 × 4 in (W × H × D)
+Materials: Welded mild steel
+Year: 2026
+AudioCredit: Recorded excerpt of the depicted passage (Johann Sebastian Bach)
+Featured: false
+
+# Only needed when Status is "on-display":
+Venue:
+City:
+Address:
+VenueUrl:
+
+# Put everything for the artist notes below "Description:" (blank lines create paragraphs):
+Description:
+Write the story behind this musical passage and sculpture here.
+
+Add a second paragraph if desired.

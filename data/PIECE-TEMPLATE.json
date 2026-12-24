@@ -1,0 +1,29 @@
+{
+  "id": "example-piece-slug",
+  "catalogueNumber": "15.00",
+  "title": "Piece Title",
+  "composer": "Composer Name",
+  "subtitle": "Full Work Title · From Composition, m. 1–4, Composer Name",
+  "status": "available",
+  "aspect": "standard",
+  "description": "Write your first paragraph here.\n\nLeave a blank line (\\n\\n) between paragraphs for clean spacing on the piece page.",
+  "materials": "Welded mild steel",
+  "dimensions": "30 × 10 × 4 in (W × H × D)",
+  "year": "2026",
+  "valuedAt": "$1,500",
+  "images": [
+    {
+      "src": "assets/images/pieces/example-piece-slug/01.jpg",
+      "alt": "Main front view of Piece Title welded mild steel sculpture on a gallery wall"
+    },
+    {
+      "src": "assets/images/pieces/example-piece-slug/02.jpg",
+      "alt": "Close-up detail of Piece Title showing welded note stems and shadow lines"
+    }
+  ],
+  "audio": "assets/audio/example-piece-slug.m4a",
+  "audioCredit": "Recorded excerpt of the depicted passage (Composer Name)",
+  "youtubeUrl": "https://www.youtube.com/watch?v=VIDEO_ID",
+  "location": null,
+  "featured": false
+}

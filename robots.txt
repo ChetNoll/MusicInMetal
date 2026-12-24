@@ -1,0 +1,14 @@
+# Music in Metal robots.txt
+# Allow search engines to index all public gallery pages.
+# Keep internal print placards and helper files out of search results.
+
+User-agent: *
+Allow: /
+Disallow: /qr.html
+Disallow: /tools/
+Disallow: /data/PIECE-TEMPLATE.json
+Disallow: /sitemap-TEMPLATE.xml
+
+# Once your custom domain is live and you rename sitemap-TEMPLATE.xml to sitemap.xml,
+# uncomment the line below with your confirmed domain:
+# Sitemap: https://musicinmetal.com/sitemap.xml
